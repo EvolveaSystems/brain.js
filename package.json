@@ -111,7 +111,8 @@
     "watch:node": "rollup -c rollup.config.js -w",
     "watch:test": "jest --watch",
     "clean": "del ./dist",
-    "prepare": "npm run clean; npm run build"
+    "prepare": "npm run clean; npm run build",
+    "preinstall": "node preinstall.js"
   },
   "types": "dist/",
   "unpkg": "dist/browser.js",
