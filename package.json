@@ -112,7 +112,6 @@
     "watch:test": "jest --watch",
     "clean": "del ./dist",
     "prepare": "npm run clean; npm run build",
-    "preinstall": "node preinstall.js"
   },
   "types": "dist/",
   "unpkg": "dist/browser.js",
